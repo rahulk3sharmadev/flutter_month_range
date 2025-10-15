@@ -1,0 +1,26 @@
+name: flutter_month_range
+description: A simple and elegant horizontal month range picker widget for Flutter.
+version: 0.0.4
+homepage: https://github.com/rahulk3sharmadev/flutter_month_range
+repository: https://github.com/rahulk3sharmadev/flutter_month_range
+issue_tracker: https://github.com/rahulk3sharmadev/flutter_month_range/issues
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - screenshots/demo_1.png
+    - screenshots/demo_2.png
+
