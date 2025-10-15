@@ -1,4 +1,5 @@
-## 0.0.4
+## 0.0.5
 - Improved UI for date range picker.
-- More customis
+- More customise options
 - Attached screenshot
+- git repo updated

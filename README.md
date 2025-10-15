@@ -16,13 +16,13 @@ Add to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flutter_month_range: ^0.0.4
+  flutter_month_range: ^0.0.5
 ```
 
 ## 📸 Screenshot
 
-![Screenshot](screenshots/demo_1.png)
-![Screenshot](screenshots/demo_2.png)
+![Screenshot](https://raw.githubusercontent.com/rahulk3sharmadev/flutter_month_range/main/screenshots/demo_1.png)
+![Screenshot](https://raw.githubusercontent.com/rahulk3sharmadev/flutter_month_range/main/screenshots/demo_2.png)
 
 ## Usage
 
@@ -38,10 +38,10 @@ FloatingActionButton(
         endDateLabel: 'End Date',
         dateFormat: 'dd-MM-yyyy',
         monthYearFormat: 'MMM yyyy',
-        disablePastDates: true,
-        applyButtonText: 'Done',
-        applyButtonHeight: 46,
-        applyButtonBackgroundColor: Colors.blue,
+        disablePastDates: false,
+        // applyButtonText: 'Done',
+        // applyButtonHeight: 46,
+        // applyButtonBackgroundColor: Colors.blue,
         // Optional styling parameters:
         // applyButtonTextColor: Colors.white,
         // rangeColor: Colors.blue.shade300,
